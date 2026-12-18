@@ -1,0 +1,8 @@
+{
+  "top1_match_rate": 1.0,
+  "min_support_jaccard": 0.8182,
+  "mean_support_jaccard": 0.847,
+  "max_top5_logprob_diff": 0.566853,
+  "mean_union_sym_kl": 0.00132013,
+  "cont32_exact_rate": 1.0
+}

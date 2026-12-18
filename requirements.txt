@@ -1,0 +1,8 @@
+torch>=2.5.0
+safetensors>=0.4.5
+huggingface_hub>=0.27.0
+datasets>=2.20.0
+scipy>=1.11.0
+pillow>=10.0.0
+tqdm>=4.66.0
+pytest>=8.0.0

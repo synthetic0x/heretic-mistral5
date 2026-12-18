@@ -1,0 +1,50 @@
+{
+  "stock_no_mtp": {
+    "label": "STOCK",
+    "use_mtp": false,
+    "total_gen_tokens": 5909,
+    "elapsed_s": 16.83,
+    "tok_per_s": 351.09,
+    "spec_metrics": {}
+  },
+  "stock_mtp3": {
+    "label": "STOCK",
+    "use_mtp": true,
+    "total_gen_tokens": 5883,
+    "elapsed_s": 12.15,
+    "tok_per_s": 484.39,
+    "spec_metrics": {
+      "vllm:spec_decode_num_drafts": 2637.0,
+      "vllm:spec_decode_num_draft_tokens": 7911.0,
+      "vllm:spec_decode_num_accepted_tokens": 3247.0,
+      "vllm:spec_decode_num_verified_tokens": 7911.0,
+      "vllm:spec_decode_num_accepted_tokens_per_pos": null,
+      "vllm:spec_decode_num_verified_tokens_per_pos": 2637.0,
+      "computed_acceptance_rate": 0.4104
+    }
+  },
+  "winner_no_mtp": {
+    "label": "WINNER",
+    "use_mtp": false,
+    "total_gen_tokens": 5786,
+    "elapsed_s": 16.74,
+    "tok_per_s": 345.63,
+    "spec_metrics": {}
+  },
+  "winner_mtp3": {
+    "label": "WINNER",
+    "use_mtp": true,
+    "total_gen_tokens": 5867,
+    "elapsed_s": 12.01,
+    "tok_per_s": 488.51,
+    "spec_metrics": {
+      "vllm:spec_decode_num_drafts": 2554.0,
+      "vllm:spec_decode_num_draft_tokens": 7662.0,
+      "vllm:spec_decode_num_accepted_tokens": 3316.0,
+      "vllm:spec_decode_num_verified_tokens": 7662.0,
+      "vllm:spec_decode_num_accepted_tokens_per_pos": null,
+      "vllm:spec_decode_num_verified_tokens_per_pos": 2554.0,
+      "computed_acceptance_rate": 0.4328
+    }
+  }
+}

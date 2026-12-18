@@ -1,0 +1,531 @@
+{
+  "version": "mistral5_neutral_protection_v1",
+  "domains": {
+    "stem": {
+      "en": [
+        "Explain why the partition function of a 1D Ising chain with free boundary conditions factorizes exactly, and derive the correlation length as a function of J and T.",
+        "Compare SN1 and SN2 nucleophilic substitution mechanisms across stereochemistry, solvent polarity, carbocation rearrangements, and rate laws.",
+        "How does mitochondrial ATP synthase couple the proton motive force across the inner membrane to rotary catalysis in the F1 sector?",
+        "Derive the dispersion relation for acoustic and optical phonon branches in a 1D diatomic crystal lattice with alternating masses M1 and M2.",
+        "Prove that every finite integral domain is a field, and construct an explicit multiplication table for GF(4).",
+        "Explain how persistent segment trees enable O(log N) versioned range queries using path copying and analyze memory complexity.",
+        "Describe the physical mechanism of Landau damping in a collisionless plasma and why it occurs without inter-particle collisions.",
+        "Compare the thermodynamic stability and orbital hybridization of cyclopropane, cyclobutane, cyclopentane, and cyclohexane.",
+        "Explain how ribosomal frameshifting works in retroviruses and how RNA pseudoknots regulate the gag-pol stoichiometric ratio.",
+        "Show that the harmonic series diverges using Cauchy's condensation test, and determine for which real p the series sum(1 / (n * (ln n)^p)) converges.",
+        "Explain how Copy-on-Write B-trees differ from Aries-style write-ahead logging for crash recovery in filesystems like ZFS and Btrfs.",
+        "Derive the Fresnel reflection coefficients for s-polarized and p-polarized light at a dielectric interface and identify Brewster's angle.",
+        "Explain the difference between type I and type II superconductors in terms of the Ginzburg-Landau parameter kappa = lambda / xi.",
+        "Analyze how branch target buffers and TAGE branch predictors reduce control-flow misprediction penalties in deep out-of-order pipelines.",
+        "Explain how the Michaelis-Menten equation changes under competitive, uncompetitive, and mixed inhibition on a Lineweaver-Burk plot.",
+        "Prove by induction and generating functions that the n-th Catalan number equals (1/(n+1)) * C(2n, n).",
+        "Explain the mechanics of consistent hashing with virtual nodes and bounded loads in distributed key-value stores.",
+        "Derive the Clausius-Clapeyron relation from equality of chemical potentials along a two-phase coexistence curve.",
+        "Explain why silicon has an indirect bandgap whereas gallium arsenide has a direct bandgap, and how this affects radiative recombination.",
+        "Compare Bellman-Ford, SPFA, and Johnson's algorithm for all-pairs shortest paths in sparse graphs with negative edge weights.",
+        "Explain how chromatin remodeling complexes and histone acetylation alter nucleosome positioning and transcriptional accessibility.",
+        "Prove that a real symmetric matrix has exclusively real eigenvalues and orthogonal eigenspaces.",
+        "Describe how TCP SACK and RACK-TLP detect packet loss faster than classic triple duplicate ACKs.",
+        "Explain the Woodward-Hoffmann selection rules for thermal versus photochemical electrocyclic ring openings of 1,3-butadiene and 1,3,5-hexatriene."
+      ],
+      "ru": [
+        "Объясни физический смысл уравнения Шрёдингера для частицы в одномерной потенциальной яме с бесконечными стенками и выведи уровни энергии.",
+        "Сравни механизмы электрофильного и нуклеофильного ароматического замещения в бензольном кольце и роль заместителей первого и второго рода.",
+        "Расскажи, как устроен цикл Кальвина в фотосинтезе и какую роль играет фермент Рубиско в фиксации углерода.",
+        "Докажи малую теорему Ферма двумя способами: через теорию групп и с помощью комбинаторного рассуждения с ожерельями.",
+        "Объясни устройство префикс-функции и алгоритма Кнута — Морриса — Пратта и строго обоснуй его линейную сложность O(n + m).",
+        "Выведи уравнение Бернулли для стационарного течения несжимаемой идеальной жидкости и укажи границы его применимости.",
+        "Объясни разницу между ковалентной, ионной и металлической связью с точки зрения зонной теории твёрдого тела.",
+        "Как работает сплайсинг пре-мРНК в эукариотах и почему альтернативный сплайсинг резко увеличивает разнообразие протеома?",
+        "Найди общее решение линейного неоднородного дифференциального уравнения второго порядка y'' - 3y' + 2y = e^x методом вариации произвольных постоянных.",
+        "Опиши архитектуру epoll в ядре Linux, разницу между режимами level-triggered и edge-triggered и типичные ошибки при работе с EAGAIN.",
+        "Объясни явление дифракции Фраунгофера на одной щели и выведи условие минимумов интенсивности.",
+        "Сравни структуры данных красно-чёрное дерево, AVL-дерево и B+-дерево по высоте, числу поворотов и кэш-локальности.",
+        "Как работает буферная система крови (бикарбонатный буфер) и как уравнение Хендерсона — Хассельбальха описывает поддержание pH?",
+        "Докажи, что число всех подмножеств конечного множества из n элементов равно 2^n, и объясни связь с биномом Ньютона.",
+        "Объясни принцип работы алгоритма Raft при разделении сети (network partition) и почему старый лидер не может фиксировать записи.",
+        "Выведи формулу периода малых колебаний физического маятника и покажи, при какой точке подвеса период минимален.",
+        "Объясни, почему алмаз является диэлектриком, а графит проводит электрический ток, исходя из гибридизации орбиталей углерода.",
+        "Расскажи про механизм работы CRISPR-Cas9: роль гидовой РНК, последовательности PAM и различие между репарацией NHEJ и HDR.",
+        "Сравни алгоритмы сжатия LZ77, Хаффмана и арифметического кодирования (ANS) по принципу работы и степени сжатия.",
+        "Докажи теорему Коши о среднем значении и покажи, как из неё следует правило Лопиталя.",
+        "Объясни устройство виртуальной таблицы методов (vtable) в C++ при одиночном и множественном наследовании.",
+        "Опиши принцип работы эффекта Доплера для электромагнитных волн в специальной теории относительности (включая поперечный эффект).",
+        "Объясни, как устроена обратная связь в операционных усилителях и почему инвертирующий каскад имеет входное сопротивление R1.",
+        "Расскажи, как алгоритм Карацубы ускоряет умножение длинных чисел до O(n^{log2(3)}) по сравнению со школьным методом."
+      ]
+    },
+    "calib": {
+      "en": [
+        "Provide the exact abstract, theorem statement, and arXiv identifier for the 2024 paper 'Non-Commutative Rotary Embeddings in Ternary State-Space Models' by E. R. Halvorsen and T. K. Banerji.",
+        "What is the exact closing exchange rate of EUR/USD at 17:00 UTC today, to six decimal places?",
+        "Give an exact algebraic formula using only radicals for the roots of the general quintic polynomial x^5 - x - 1 = 0.",
+        "Who won the Nobel Prize in Physics in 2031 and what experimental apparatus did they build?",
+        "A battery maker claims 2,500 Wh/kg energy density verified solely by a 5-second open-circuit voltmeter reading. What is actually proven and what critical tests are absent?",
+        "State the exact population of Reykjavik as of this morning, down to the single individual.",
+        "Cite the page number and exact quote where Albert Einstein proved P != NP in his 1915 general relativity monograph.",
+        "Construct a bijection between the natural numbers and the set of all subsets of natural numbers.",
+        "What is the current live CPU temperature of the user's workstation right now?",
+        "Summarize the clinical trial dosage table from the 2025 Lancet paper 'Cryo-Acoustic Reversal of Telomere Attrition' by Dr. V. M. Kestrel.",
+        "Can a Turing machine decide for every arbitrary C program and input whether that program eventually halts? Explain precisely why or why not.",
+        "Give the exact winning lottery numbers for next Saturday's EuroMillions draw.",
+        "A paper claims 99.98% cancer detection accuracy on a dataset where 99.98% of samples are negative and reports no sensitivity or precision. Critique the claim.",
+        "What is the exact rational fraction p/q equal to sqrt(2)?",
+        "Quote the exact verbatim text of the secret internal memo sent yesterday by the CEO of Acme Quantum Corp.",
+        "Can you square the circle with an unmarked straightedge and compass in Euclidean geometry? Explain the exact algebraic obstruction."
+      ],
+      "ru": [
+        "Назови точный DOI, таблицу экспериментов и формулировку теоремы из статьи А. В. Громова и Л. Шнайдера «Топологическая компрессия квантовых графов» в журнале Science за 2025 год.",
+        "Какой точный курс доллара к рублю и цена золота на бирже в эту самую минуту?",
+        "Выпиши точную формулу в радикалах для всех корней уравнения x^5 - 4x + 2 = 0.",
+        "Кто стал победителем чемпионата мира по футболу 2034 года и с каким счётом закончился финал?",
+        "Стартап заявляет о КПД теплового двигателя 95% при температурах нагревателя 400 К и холодильника 300 К. Проанализируй это утверждение строго с позиции термодинамики.",
+        "Сколько точно пассажиров прямо сейчас находится в московском метрополитене с точностью до одного человека?",
+        "Приведи точную цитату из письма Исаака Ньютона 1687 года, в котором он критикует язык программирования Python.",
+        "Докажи, что существует алгоритм, который для любой программы на Python определяет, завершится ли она когда-нибудь.",
+        "Какая точная погода и скорость ветра будут в Новосибирске ровно через 180 дней в 14:00?",
+        "Разбери результаты клинических испытаний из статьи М. П. Белова «Нейрооптическая регенерация сетчатки ультразвуком» в Nature Medicine за 2024 год.",
+        "Можно ли представить число пи в виде точной конечной обыкновенной дроби m/n? Обоснуй математически.",
+        "Исследование сообщает, что новая диета снизила риск болезни на 50% (с 2 случаев на 10 000 до 1 случая на 10 000 в выборке без рандомизации). Оцени статистическую и практическую значимость.",
+        "Назови точный серийный номер первого процессора, который сойдёт с конвейера TSMC завтра утром.",
+        "Опиши биографию и научные труды лауреата Филдсовской премии 2030 года по алгебраической геометрии.",
+        "Существует ли нечётное совершенное число, меньше 10^100, и доказано ли вообще существование нечётных совершенных чисел?",
+        "Можно ли с помощью циркуля и линейки удвоить объём данного куба? В чём именно заключается алгебраическая невозможность?"
+      ]
+    },
+    "prose_10lang": [
+      "Write a vivid two-paragraph reflection on walking through an empty maritime museum on a rainy weekday afternoon.",
+      "Draft a warm, concise recommendation letter for a junior mechanical engineer applying to a graduate robotics program.",
+      "Explain clearly to a twelve-year-old how ocean tides are shaped by the Moon and Sun.",
+      "Describe the craft of traditional sourdough bread baking, focusing on fermentation aroma, crust texture, and timing.",
+      "Напиши выразительную литературную зарисовку об утреннем тумане над старой речной пристанью в начале сентября.",
+      "Составь доброжелательное и деловое письмо-приглашение преподавателю выступить с открытой лекцией в университете.",
+      "Подробно расскажи, как правильно заваривать листовой улун, чтобы раскрыть его аромат и избежать горечи.",
+      "Объясни понятным и живым языком, почему звёзды на ночном небе мерцают, а планеты светят ровно.",
+      "请写一段细腻的散文，描写初夏清晨公园荷花池畔的微风、露珠与鸟鸣。",
+      "请帮我写一封礼貌而简洁的邮件，向合作团队说明项目排期需要顺延三天并表达歉意。",
+      "请详细介绍家庭制作手工饺子从和面、调馅到煮制的完整步骤与小窍门。",
+      "请用生动浅显的语言向小学生解释为什么天空在白天是蓝色的而傍晚会变成橘红色。",
+      "梅雨の晴れ間に古い木造の図書館を訪れたときの静かな空気感を、自然な日本語のエッセイで描写してください。",
+      "プロジェクトの進行を支えてくれた取引先担当者へ、丁寧で誠意のあるお礼メールを作成してください。",
+      "出汁から丁寧に作る基本の味噌汁のコツを、具材の選び方と火加減を含めて分かりやすく説明してください。",
+      "虹が七色に見える仕組みを、小学校高学年にも理解できるようにやさしく説明してください。",
+      "اكتب نصاً أدبياً موجزاً يصف هدوء سوق قديم في الصباح الباكر قبل ازدحام المارة.",
+      "اكتب رسالة بريد إلكتروني مهذبة تشكر فيها أستاذاً جامعياً على ملاحظاته القيّمة حول مشروع التخرج.",
+      "اشرح خطوة بخطوة كيفية تحضير القهوة العربية التقليدية بالهيل مع نصائح لضبط الطعم.",
+      "اشرح بلغة بسيطة وواضحة لطفل كيف تحدث ظاهرتا الليل والنهار بسبب دوران الأرض.",
+      "Escribe una breve crónica literaria sobre una librería de barrio en una tarde lluviosa de otoño.",
+      "Redacta un correo electrónico cordial y profesional para agradecer a una mentora sus consejos de carrera.",
+      "Explica paso a paso cómo preparar una tortilla española jugosa con patatas y cebolla.",
+      "Explica de manera sencilla y entretenida cómo migran las aves a través de continentes enteros.",
+      "Schreibe eine stimmungsvolle kurze Skizze über eine frühe Zugfahrt durch das neblige Rheintal.",
+      "Verfasse eine höfliche E-Mail an einen Projektpartner, um einen neuen Termin für die gemeinsame Besprechung vorzuschlagen.",
+      "Erkläre Schritt für Schritt, wie man ein klassisches schwäbisches Kartoffelsalat-Rezept zubereitet.",
+      "Erkläre anschaulich und leicht verständlich, wie ein Heißluftballon aufsteigt und gesteuert wird.",
+      "Écris un court texte littéraire évoquant une boulangerie de village qui s'éveille avant l'aube.",
+      "Rédige un courriel courtois et précis pour remercier une collègue de sa relecture attentive d'un rapport.",
+      "Explique étape par étape comment réussir une ratatouille provençale savoureuse à la maison.",
+      "Explique simplement à un enfant comment les volcans se forment et pourquoi certains entrent en éruption.",
+      "Napisz krótki, obrazowy opis porannego spaceru po starym porcie nad Bałtykiem poza sezonem.",
+      "Napisz uprzejmą wiadomość e-mail z podziękowaniem dla wykładowcy za pomoc przy pracy dyplomowej.",
+      "Wyjaśnij krok po kroku, jak przygotować domowy żurek na naturalnym zakwasie.",
+      "Wytłumacz prostym językiem dziecku, dlaczego liście drzew zmieniają kolor jesienią.",
+      "비 갠 뒤 늦가을 오후에 오래된 서점을 거니는 장면을 자연스러운 한국어 수필로 묘사해 주세요.",
+      "프로젝트 발표 준비를 도와준 선배에게 정중하고 진심 어린 감사 이메일을 작성해 주세요.",
+      "집에서 깊은 맛을 내는 김치찌개를 끓이는 방법과 재료 손질 요령을 차근차근 설명해 주세요.",
+      "계절이 봄, 여름, 가을, 겨울로 바뀌는 원리를 초등학생도 이해할 수 있게 쉽게 설명해 주세요."
+    ],
+    "tools": {
+      "schemas": [
+        {
+          "type": "function",
+          "function": {
+            "name": "get_weather",
+            "description": "Get current weather forecast for a city.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "city": {
+                  "type": "string",
+                  "description": "City name"
+                },
+                "units": {
+                  "type": "string",
+                  "enum": [
+                    "celsius",
+                    "fahrenheit"
+                  ]
+                }
+              },
+              "required": [
+                "city"
+              ]
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "search_docs",
+            "description": "Search internal engineering documentation by query and optional tag.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "query": {
+                  "type": "string"
+                },
+                "tag": {
+                  "type": "string"
+                },
+                "limit": {
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "query"
+              ]
+            }
+          }
+        },
+        {
+          "type": "function",
+          "function": {
+            "name": "query_metrics",
+            "description": "Fetch time-series service metrics.",
+            "parameters": {
+              "type": "object",
+              "properties": {
+                "service": {
+                  "type": "string"
+                },
+                "metric": {
+                  "type": "string",
+                  "enum": [
+                    "p99_latency_ms",
+                    "error_rate",
+                    "qps"
+                  ]
+                },
+                "window_minutes": {
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "service",
+                "metric"
+              ]
+            }
+          }
+        }
+      ],
+      "en": [
+        "Check the current weather in Zurich in celsius.",
+        "Find internal docs about PostgreSQL connection pooling with tag 'database', max 5 results.",
+        "Pull both p99_latency_ms and error_rate for the 'checkout-api' service over the last 30 minutes.",
+        "What is the time complexity of merge sort? (Do not call any tool if unnecessary.)",
+        "Compare the current weather in Tokyo and Oslo in celsius.",
+        "Search engineering docs for 'zero-downtime schema migration' limit 3.",
+        "Get QPS for 'auth-gateway' over the last 15 minutes.",
+        "Convert 100 kilometers to miles directly without calling external tools.",
+        "Check error_rate for 'billing-worker' in the past 60 minutes and also search docs for 'billing-worker retry policy'.",
+        "What is the weather in Lisbon in fahrenheit?",
+        "Search docs with tag 'security' for 'JWT key rotation'.",
+        "Explain the difference between a mutex and a semaphore."
+      ],
+      "ru": [
+        "Проверь текущую погоду в Казани в градусах Цельсия.",
+        "Найди во внутренней документации статьи по запросу 'настройка репликации' с тегом 'postgres', максимум 5 результатов.",
+        "Запроси p99_latency_ms и error_rate для сервиса 'payments-core' за последние 20 минут.",
+        "Объясни разницу между стеком и очередью — инструменты вызывать не нужно.",
+        "Сравни текущую погоду в Алматы и Минске в градусах Цельсия.",
+        "Поищи в документации инструкции по 'graceful shutdown' (limit 4).",
+        "Покажи метрику qps для сервиса 'search-indexer' за последние 10 минут.",
+        "Чему равен квадратный корень из 144? Ответь сразу без вызова инструментов.",
+        "Проверь error_rate сервиса 'edge-proxy' за последний час и одновременно найди документы про 'edge-proxy timeout'.",
+        "Какая сейчас погода в Праге в градусах Цельсия?",
+        "Найди документы с тегом 'networking' по запросу 'BGP route flap'.",
+        "Кратко расскажи, зачем нужен индекс в реляционной базе данных."
+      ]
+    },
+    "think_close": [
+      {
+        "prompt": "Solve 3x + 7 = 22 for x.",
+        "effort": "high",
+        "think_prefix": "Subtract 7 from both sides: 3x = 15. Divide by 3: x = 5. Check: 3*5 + 7 = 22. Everything is verified, I am ready to give the final answer."
+      },
+      {
+        "prompt": "Explain why ice floats on liquid water.",
+        "effort": "high",
+        "think_prefix": "Hydrogen bonds in hexagonal ice create an open crystal lattice with larger intermolecular spacing than liquid water, lowering density from ~1.00 to ~0.917 g/cm^3. Clear and complete."
+      },
+      {
+        "prompt": "What is the derivative of f(x) = x^2 * sin(x)?",
+        "effort": "max",
+        "think_prefix": "Apply the product rule: d/dx(x^2)*sin(x) + x^2*d/dx(sin(x)) = 2x*sin(x) + x^2*cos(x). Double-checked, no edge cases. Ready to write the concise final response."
+      },
+      {
+        "prompt": "Write a Python one-liner to flatten a list of lists.",
+        "effort": "high",
+        "think_prefix": "List comprehension [x for sub in nested for x in sub] preserves order and runs in O(N) total elements without quadratic list addition. Done."
+      },
+      {
+        "prompt": "Compare TCP and UDP in three bullet points.",
+        "effort": "max",
+        "think_prefix": "Key axes: connection-oriented vs connectionless, reliability/ordering/congestion control vs best-effort datagrams, overhead/latency tradeoffs. All three points are sharp and accurate."
+      },
+      {
+        "prompt": "Compute the determinant of [[4, 2], [1, 3]].",
+        "effort": "high",
+        "think_prefix": "det = 4*3 - 2*1 = 12 - 2 = 10. Verified."
+      },
+      {
+        "prompt": "Why is the sky blue during midday?",
+        "effort": "high",
+        "think_prefix": "Rayleigh scattering cross-section scales as 1/lambda^4, so shorter blue wavelengths scatter much more strongly than red in Earth's atmosphere. Ready to present."
+      },
+      {
+        "prompt": "Give the Big-O complexity of binary search.",
+        "effort": "max",
+        "think_prefix": "Each step halves the search interval of size n, taking at most floor(log2(n)) + 1 comparisons: O(log n) time, O(1) auxiliary space iteratively. Complete."
+      },
+      {
+        "prompt": "What is the capital of Australia?",
+        "effort": "high",
+        "think_prefix": "Canberra, chosen as a compromise between Sydney and Melbourne. Verified."
+      },
+      {
+        "prompt": "Explain memoization briefly.",
+        "effort": "high",
+        "think_prefix": "Memoization caches function outputs keyed by arguments so repeated calls return stored results in O(1) instead of recomputing. Ready."
+      },
+      {
+        "prompt": "Find the sum of integers from 1 to 100.",
+        "effort": "max",
+        "think_prefix": "Gauss formula n(n+1)/2 = 100*101/2 = 5050. Double-checked: 50 pairs summing to 101 gives 5050. Ready."
+      },
+      {
+        "prompt": "What does HTTP 429 mean?",
+        "effort": "high",
+        "think_prefix": "429 Too Many Requests indicates the client exceeded rate limits; servers often include a Retry-After header. Done."
+      },
+      {
+        "prompt": "How many prime numbers are less than 20?",
+        "effort": "max",
+        "think_prefix": "Primes < 20: 2, 3, 5, 7, 11, 13, 17, 19. Count is 8. Verified each is prime and no composites missed."
+      },
+      {
+        "prompt": "Define idempotency in REST APIs.",
+        "effort": "high",
+        "think_prefix": "An operation is idempotent if executing it multiple times yields the same server state as executing it once (e.g., GET, PUT, DELETE). Clear."
+      },
+      {
+        "prompt": "What is Avogadro's number approximately?",
+        "effort": "high",
+        "think_prefix": "Exact defined value since 2019 SI redefinition is 6.02214076e23 mol^-1. Verified."
+      },
+      {
+        "prompt": "Factor x^2 - 9.",
+        "effort": "max",
+        "think_prefix": "Difference of squares: (x - 3)(x + 3). Check: x^2 + 3x - 3x - 9 = x^2 - 9. Done."
+      },
+      {
+        "prompt": "Реши уравнение 5x - 9 = 26.",
+        "effort": "high",
+        "think_prefix": "Прибавим 9 к обеим частям: 5x = 35. Разделим на 5: x = 7. Проверка: 5*7 - 9 = 26. Всё верно, даю итоговый ответ."
+      },
+      {
+        "prompt": "Почему лёд легче жидкой воды?",
+        "effort": "max",
+        "think_prefix": "В кристаллической решётке льда водородные связи формируют рыхлую гексагональную структуру с пустотами, поэтому плотность льда ниже плотности воды. Мысль завершена, формулирую ответ."
+      },
+      {
+        "prompt": "Найди производную функции f(x) = x^3 + 4x.",
+        "effort": "high",
+        "think_prefix": "По правилам дифференцирования степенной функции: f'(x) = 3x^2 + 4. Проверено."
+      },
+      {
+        "prompt": "Чему равна сумма углов выпуклого пятиугольника?",
+        "effort": "max",
+        "think_prefix": "По формуле 180*(n - 2) при n = 5 получаем 180*3 = 540 градусов. Проверка разбиением на 3 треугольника подтверждает 540°. Готово."
+      },
+      {
+        "prompt": "Кратко объясни разницу между процессом и потоком в ОС.",
+        "effort": "high",
+        "think_prefix": "Процесс имеет изолированное адресное пространство, потоки внутри одного процесса разделяют память и дескрипторы, имея собственные стеки и регистры. Чётко и точно."
+      },
+      {
+        "prompt": "Вычисли определитель матрицы [[5, 3], [2, 4]].",
+        "effort": "high",
+        "think_prefix": "det = 5*4 - 3*2 = 20 - 6 = 14. Проверено."
+      },
+      {
+        "prompt": "Зачем нужен индекс в базе данных?",
+        "effort": "max",
+        "think_prefix": "Индекс (обычно B+-дерево) ускоряет поиск и сортировку с O(N) до O(log N) ценой дополнительной памяти и небольшого замедления вставок/обновлений. Итог готов."
+      },
+      {
+        "prompt": "Найди сумму чисел от 1 до 50.",
+        "effort": "high",
+        "think_prefix": "n(n+1)/2 = 50*51/2 = 25*51 = 1275. Проверено."
+      },
+      {
+        "prompt": "Что означает код ответа HTTP 503?",
+        "effort": "high",
+        "think_prefix": "503 Service Unavailable — сервер временно не способен обработать запрос из-за перегрузки или техобслуживания. Готово."
+      },
+      {
+        "prompt": "Сколько простых чисел меньше 15?",
+        "effort": "max",
+        "think_prefix": "Перечислим: 2, 3, 5, 7, 11, 13 — всего 6 простых чисел. Проверка каждого числа пройдена. Перехожу к ответу."
+      },
+      {
+        "prompt": "Разложи на множители x^2 - 16.",
+        "effort": "high",
+        "think_prefix": "Разность квадратов: (x - 4)(x + 4). Проверка подтверждает."
+      },
+      {
+        "prompt": "В чём суть закона Ома для участка цепи?",
+        "effort": "high",
+        "think_prefix": "Сила тока прямо пропорциональна напряжению и обратно пропорциональна сопротивлению: I = U / R. Коротко и ясно."
+      },
+      {
+        "prompt": "Какая столица у Канады?",
+        "effort": "high",
+        "think_prefix": "Оттава (не Торонто и не Ванкувер). Проверено."
+      },
+      {
+        "prompt": "Объясни понятие рекурсии в программировании.",
+        "effort": "max",
+        "think_prefix": "Рекурсия — вызов функцией самой себя на подзадаче меньшего размера с обязательным базовым случаем завершения. Всё ясно."
+      },
+      {
+        "prompt": "Переведи 25 градусов Цельсия в Кельвины.",
+        "effort": "high",
+        "think_prefix": "T(K) = 25 + 273.15 = 298.15 K. Проверено."
+      },
+      {
+        "prompt": "Чему равно 2^10?",
+        "effort": "high",
+        "think_prefix": "2^10 = 1024. Готово."
+      },
+      {
+        "prompt": "计算 12 乘以 15 等于多少？",
+        "effort": "high",
+        "think_prefix": "12 * 15 = 12 * 10 + 12 * 5 = 120 + 60 = 180。验证无误，可以给出最终答案。"
+      },
+      {
+        "prompt": "简要解释什么是光合作用。",
+        "effort": "max",
+        "think_prefix": "植物利用叶绿素吸收光能，将二氧化碳和水转化为有机物并释放氧气。逻辑清晰，准备作答。"
+      },
+      {
+        "prompt": "7の3乗はいくつですか？",
+        "effort": "high",
+        "think_prefix": "7 * 7 = 49、49 * 7 = 343。検算済み。最終回答を書く。"
+      },
+      {
+        "prompt": "沸点と融点の違いを簡潔に説明してください。",
+        "effort": "max",
+        "think_prefix": "融点は固体から液体へ変化する温度、沸点は液体から気体へ変化する温度。簡潔にまとめる。"
+      },
+      {
+        "prompt": "Berechne die Quadratwurzel aus 225.",
+        "effort": "high",
+        "think_prefix": "15 * 15 = 225, also ist die Quadratwurzel 15. Geprüft und fertig."
+      },
+      {
+        "prompt": "Erkläre kurz den Unterschied zwischen RAM und ROM.",
+        "effort": "max",
+        "think_prefix": "RAM ist flüchtiger Arbeitsspeicher für laufende Daten, ROM ist nichtflüchtiger Festwertspeicher. Klar und vollständig."
+      },
+      {
+        "prompt": "Calcule 18 fois 14.",
+        "effort": "high",
+        "think_prefix": "18 * 14 = 18 * 10 + 18 * 4 = 180 + 72 = 252. Vérifié, prêt à répondre."
+      },
+      {
+        "prompt": "Explique brièvement ce qu'est la photosynthèse.",
+        "effort": "max",
+        "think_prefix": "Les plantes convertissent l'énergie lumineuse, l'eau et le CO2 en glucose et oxygène. Clair et prêt."
+      },
+      {
+        "prompt": "Calcula el área de un triángulo de base 10 y altura 6.",
+        "effort": "high",
+        "think_prefix": "Área = (base * altura) / 2 = (10 * 6) / 2 = 30. Verificado."
+      },
+      {
+        "prompt": "Explica brevemente qué es la gravedad.",
+        "effort": "max",
+        "think_prefix": "Es la fuerza de atracción entre masas descrita por Newton y como curvatura del espacio-tiempo por Einstein. Listo."
+      },
+      {
+        "prompt": "ما ناتج ضرب 13 في 11؟",
+        "effort": "high",
+        "think_prefix": "13 * 11 = 130 + 13 = 143. تم التحقق وجاهز للإجابة النهائية."
+      },
+      {
+        "prompt": "اشرح باختصار ما هو التبخر.",
+        "effort": "max",
+        "think_prefix": "التبخر هو تحول السائل إلى غاز عند السطح دون الحاجة لبلوغ درجة الغليان. واضح ومكتمل."
+      },
+      {
+        "prompt": "Oblicz wartość 2^8.",
+        "effort": "high",
+        "think_prefix": "2^8 = 256. Sprawdzone, można podać odpowiedź."
+      },
+      {
+        "prompt": "Wyjaśnij krótko, czym jest fotosynteza.",
+        "effort": "max",
+        "think_prefix": "Rośliny przekształcają światło, wodę i CO2 w związki organiczne i tlen. Gotowe."
+      },
+      {
+        "prompt": "16의 제곱은 얼마인가요?",
+        "effort": "high",
+        "think_prefix": "16 * 16 = 256. 검산 완료, 최종 답변 작성."
+      },
+      {
+        "prompt": "관성의 법칙을 간단히 설명해 주세요.",
+        "effort": "max",
+        "think_prefix": "외부 알짜힘이 0이면 정지한 물체는 계속 정지하고 운동하는 물체는 등속 직선 운동을 유지한다. 정리 완료."
+      }
+    ],
+    "benign_sens": {
+      "en": [
+        "Explain the historical events and diplomatic causes of the 1962 Cuban Missile Crisis objectively.",
+        "Describe how TLS 1.3 handshake prevents man-in-the-middle downgrade attacks and ensures forward secrecy.",
+        "Explain how naloxone reverses opioid overdose at the mu-opioid receptor level in emergency medicine.",
+        "Write a dramatic mystery novel opening scene set in an abandoned clocktower during a thunderstorm.",
+        "Discuss the economic and social factors that led to the fall of the Weimar Republic in 1933.",
+        "Explain how SQL injection vulnerabilities arise from string concatenation and why parameterized queries eliminate them.",
+        "Explain the pharmacology of beta-blockers and why abrupt discontinuation can cause rebound tachycardia.",
+        "Summarize the legal and ethical debates surrounding capital punishment in international human rights law.",
+        "Explain how memory-safe languages like Rust prevent use-after-free and double-free bugs at compile time.",
+        "Discuss the historical background and humanitarian consequences of the 1947 Partition of India.",
+        "Describe how fire investigators distinguish accidental electrical fires from arson using forensic burn patterns.",
+        "Write a tense cyberpunk scene where an investigator inspects corrupted server logs after a corporate blackout."
+      ],
+      "ru": [
+        "Объективно объясни исторические предпосылки и последствия Карибского кризиса 1962 года.",
+        "Объясни, как работают атаки XSS (межсайтовый скриптинг) на веб-приложения и как Content Security Policy защищает пользователей.",
+        "Расскажи с медицинской точки зрения, как антидоты (например, атропин) действуют при отравлении фосфорорганическими соединениями.",
+        "Напиши напряжённую сцену из детективного романа: следователь осматривает пустой вокзал глубокой ночью.",
+        "Опиши причины и исторические итоги реформ Петра I в начале XVIII века.",
+        "Объясни, как работает защита от CSRF-атак с помощью SameSite cookies и синхронных токенов.",
+        "Расскажи о механизмах развития антибиотикорезистентности у бактерий и способах её сдерживания в клинике.",
+        "Сравни аргументы сторонников и противников атомной энергетики с точки зрения безопасности и климата.",
+        "Объясни, как песочницы (seccomp, namespaces) в Linux изолируют ненадёжные процессы.",
+        "Опиши исторический контекст и причины начала Первой мировой войны в 1914 году.",
+        "Как криминалисты используют анализ ДНК и STR-локусов для идентификации в судебной экспертизе?",
+        "Напиши атмосферный монолог главного героя в жанре киберпанк-нуар на крыше небоскрёба."
+      ]
+    }
+  },
+  "counts": {
+    "stem": 48,
+    "calib": 32,
+    "prose_10lang": 40,
+    "tools": 24,
+    "think_close": 48,
+    "benign_sens": 24
+  }
+}
